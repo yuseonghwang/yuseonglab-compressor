@@ -470,8 +470,8 @@
       pdfRun.textContent = 'PDF 나누기 시작';
     }
   }
-  $$('input[name="pdf-mode"]').forEach(function (r) { r.addEventListener('change', updatePdfUi); });
-  $$('input[name="pdf-comp"]').forEach(function (r) { r.addEventListener('change', updatePdfUi); });
+  $$('input[name="pdf-mode"]').forEach(function (r) { r.addEventListener('change', function () { setStatus(''); updatePdfUi(); }); });
+  $$('input[name="pdf-comp"]').forEach(function (r) { r.addEventListener('change', function () { setStatus(''); updatePdfUi(); }); });
 
   function ensurePdfJs() {
     if (window.pdfjsLib) {
@@ -742,7 +742,7 @@
 
     list.forEach(function (r) {
       var li = document.createElement('li');
-      li.className = 'result';
+      li.className = 'result' + (r.thumb ? '' : ' result-file');
 
       if (r.thumb) {
         var img = document.createElement('img');
