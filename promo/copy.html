@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>글 본문 복사 도우미</title>
+<style>body{font-family:sans-serif;padding:20px;max-width:800px;margin:0 auto}button{font-size:18px;padding:12px 20px;border-radius:10px;border:0;background:#0C6B54;color:#fff;cursor:pointer;margin:6px 0}textarea{width:100%;height:160px;font-size:13px}#st{font-weight:bold;margin-left:10px}</style></head>
+<body>
+<h1>유성랩 홍보 글 본문 복사</h1>
+<p>아래 <b>서식 포함 복사</b> 버튼을 누른 뒤 티스토리 HTML 편집기에 붙여넣으면 본문이 그대로 들어갑니다.</p>
+<button id="rich" type="button">서식 포함 복사 (HTML)</button><span id="st"></span>
+<p>일반 텍스트(HTML 소스)로 복사:</p>
+<button id="plain" type="button">HTML 소스 복사</button>
+<textarea id="src" readonly>&lt;p&gt;PDF 파일이 커서 이메일 첨부가 안 될 때, 사진 몇 장이 5MB를 넘어 업로드가 거절될 때마다 "용량 줄이는 사이트"를 찾게 됩니다. 그런데 막상 들어가 보면 회원가입을 요구하거나, 결과물에 워터마크가 붙거나, 내 파일이 남의 서버로 올라간다는 게 찝찝할 때가 많아요.&lt;/p&gt;
+&lt;p&gt;그래서 유성랩이 &lt;strong&gt;무료·무제한·서버 전송 없이&lt;/strong&gt; 동작하는 압축 변환기를 직접 만들었습니다. 설치도, 가입도, 로그인도 필요 없고, 지금 쓰는 브라우저에서 바로 열면 끝나요.&lt;/p&gt;
+&lt;p&gt;▶ &lt;strong&gt;바로 사용하기 → &lt;a href="https://yuseonghwang.github.io/yuseonglab-compressor/" target="_blank" rel="noopener"&gt;https://yuseonghwang.github.io/yuseonglab-compressor/&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yuseonghwang.github.io/yuseonglab-compressor/promo/01_home.png" alt="유성랩 무제한 PDF·이미지 압축 변환기 첫 화면 — 큰 버튼으로 이미지와 PDF를 고르는 모습" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto;"&gt;&lt;/p&gt;
+&lt;p&gt;▲ 유성랩 압축 변환기 첫 화면. 큰 버튼 하나만 누르면 이미지나 PDF를 고를 수 있어요.&lt;/p&gt;
+&lt;h2&gt;한 줄 요약&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;이미지&lt;/strong&gt;: JPG·PNG·WebP 여러 장을 한 번에 압축하고 형식도 바꿔요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PDF&lt;/strong&gt;: 용량 줄이기·합치기·나누기(페이지 추출)를 한 페이지에서.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;안전&lt;/strong&gt;: 파일은 서버로 전송되지 않고 내 브라우저 안에서만 처리돼요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;무료&lt;/strong&gt;: 회원가입·설치·워터마크·횟수 제한 없음.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;1. 이미지 압축 사이트 무료 — 여러 장 한 번에, JPG·PNG·WebP로 변환&lt;/h2&gt;
+&lt;p&gt;사진을 끌어다 놓거나 눌러서 고르면 여러 장을 한 번에 처리해요. 고를 수 있는 것은 세 가지예요.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;품질&lt;/strong&gt;: 10~100%. 보통 70~85를 추천해요. 낮출수록 용량이 작아지고, 너무 낮추면 흐려져요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;최대 크기&lt;/strong&gt;: 긴 변 기준으로 2560 / 1920 / 1280 / 800 / 640px 중 선택. 비율은 그대로 유지돼요. 원본 그대로도 가능해요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;저장 형식&lt;/strong&gt;: 원본 유지, JPG, WebP, PNG.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;테스트한 모바일 화면에서는 사진 4장이 &lt;strong&gt;원본 1.14MB → 결과 284KB, 전체 76% 줄었어요.&lt;/strong&gt; 결과마다 ‘83% 절감’ 같은 배지가 붙고, 원본보다 커진 파일은 ‘127% 커짐’처럼 주황색으로 알려 줘요. 솔직하게 보여 주는 게 낫더라고요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yuseonghwang.github.io/yuseonglab-compressor/promo/03_image_result.png" alt="이미지 4장을 압축한 결과 화면 — 원본 1.14MB에서 284KB로 76% 절감" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto;"&gt;&lt;/p&gt;
+&lt;p&gt;▲ 이미지 4장 압축 결과. 원본·결과 용량과 절감률이 나오고, ‘전체 ZIP 다운로드’로 한 번에 받을 수 있어요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;꿀팁&lt;/strong&gt;: PNG를 PNG 그대로 저장하면 무손실이라 용량이 거의 줄지 않아요. JPG나 WebP를 고르면 훨씬 작아져요. JPG로 바꾸면 투명한 부분은 흰색이 돼요.&lt;/p&gt;
+&lt;h2&gt;2. PDF 용량 줄이기 — 두 가지 방법을 골라서&lt;/h2&gt;
+&lt;p&gt;PDF는 원하는 방법을 고를 수 있어요.&lt;/p&gt;
+&lt;h3&gt;① 많이 줄이기 (이미지로 다시 만들기) — 추천&lt;/h3&gt;
+&lt;p&gt;각 페이지를 사진처럼 다시 그려서 새 PDF로 묶는 방법이에요. 스캔 문서나 사진이 많이 들어간 PDF에서 효과가 커요. 품질(40~95%)과 해상도(72·110·150·200dpi)를 고를 수 있어요.&lt;/p&gt;
+&lt;p&gt;테스트한 3쪽 스캔 PDF(1.79MB)는 기본 설정(품질 75%, 110dpi)으로 &lt;strong&gt;376KB까지 줄었어요. 80% 절감&lt;/strong&gt;이에요.&lt;/p&gt;
+&lt;p&gt;⚠️ 대신 &lt;strong&gt;글자를 선택·복사·검색할 수 없게 됩니다.&lt;/strong&gt; 사진처럼 굳는다고 생각하면 돼요. 글자를 살려야 하는 문서에는 아래 방법을 쓰세요. 앱 화면에도 같은 경고를 넣어 뒀어요.&lt;/p&gt;
+&lt;h3&gt;② 글자 그대로 (무손실 정리)&lt;/h3&gt;
+&lt;p&gt;글자는 그대로 두고 파일 구조만 정리하는 방법이에요. 줄어드는 양은 적고(거의 그대로일 때도 있어요), 원본보다 커지면 원본을 그대로 결과로 돌려줘요. 글자를 살려야 하는 계약서·보고서·과제에는 이쪽을 고르세요.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://yuseonghwang.github.io/yuseonglab-compressor/promo/05_pdf_result.png" alt="PDF 2개를 압축한 결과 화면 — big_scan.pdf 1.79MB에서 376KB로 80% 절감" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto;"&gt;&lt;/p&gt;
+&lt;p&gt;▲ PDF 2개를 압축한 결과. big_scan.pdf는 80% 줄었고, 이미 작은 text5.pdf는 원본을 그대로 담았다고 알려 줘요.&lt;/p&gt;
+&lt;h2&gt;3. PDF 합치기·나누기(페이지 추출)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;합치기&lt;/strong&gt;: PDF를 두 개 이상 올리고 ▲▼ 버튼으로 순서를 바꾼 뒤 ‘PDF 합치기 시작’만 누르면 돼요. 여러 파일을 1번부터 차례대로 이어 붙여요.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;나누기&lt;/strong&gt;: PDF에서 꺼내고 싶은 페이지를 &lt;code&gt;1-3, 5, 8-10&lt;/code&gt;처럼 적으면 그 페이지만 새 PDF가 돼요. 실수로 범위를 넘기면 몇 쪽까지 쓸 수 있는지 알려 줘요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src="https://yuseonghwang.github.io/yuseonglab-compressor/promo/04_pdf_settings.png" alt="PDF를 고르고 할 일을 선택하는 화면 — PDF 용량 줄이기, 합치기, 나누기" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto;"&gt;&lt;/p&gt;
+&lt;p&gt;▲ PDF를 고르고 할 일을 선택하는 화면. 경고 문구와 품질·해상도 설정이 한 곳에 있어요.&lt;/p&gt;
+&lt;h2&gt;4. 서버 전송 없이, 브라우저에서만 처리&lt;/h2&gt;
+&lt;p&gt;이게 이 도구의 가장 중요한 점이에요. 압축·변환·병합에 쓰이는 프로그램(라이브러리)을 사이트 안에 직접 넣어 두고, 외부 서버나 CDN에 연결하지 않아요. 그래서 파일이 어디로도 전송되지 않아요.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;페이지를 닫으면 결과도 함께 사라져요. 필요하면 먼저 다운로드하세요.&lt;/li&gt;
+&lt;li&gt;회원가입·로그인·설치·워터마크·사용 횟수 제한이 없어요.&lt;/li&gt;
+&lt;li&gt;외부 광고나 추적 스크립트도 넣지 않았어요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;사용법 (3단계면 끝)&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;이미지는 끌어다 놓거나 눌러서 고르고, PDF는 탭을 바꿔 고른 뒤 할 일(용량 줄이기·합치기·나누기)을 골라요.&lt;/li&gt;
+&lt;li&gt;품질·최대 크기·저장 형식만 정해요. 잘 모르겠으면 기본값 그대로 두세요.&lt;/li&gt;
+&lt;li&gt;시작 버튼을 누르고 결과를 확인한 뒤, 하나씩 받거나 ‘전체 ZIP 다운로드’로 한 번에 받아요.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Q. 파일이 서버로 올라가나요?&lt;/strong&gt;&lt;br&gt;아니요. 모든 처리는 지금 쓰는 기기의 브라우저 안에서만 이루어지고, 서버로 전송되지 않아요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 정말 무료인가요? 회원가입이나 워터마크는요?&lt;/strong&gt;&lt;br&gt;네. 무료이고 회원가입·설치·워터마크·횟수 제한이 없어요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. PDF 용량은 얼마나 줄어드나요?&lt;/strong&gt;&lt;br&gt;이미지로 다시 만들기는 품질과 해상도에 따라 크게 줄어요(테스트 예시 80%). 무손실 정리는 글자를 지키지만 줄어드는 양이 적어요. 문서 종류마다 달라요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 핸드폰에서도 되나요?&lt;/strong&gt;&lt;br&gt;네. 크롬, 삼성 인터넷, 사파리 같은 최신 브라우저에서 동작해요. 한 손으로도 누르기 쉽게 버튼을 크게 만들었어요.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Q. 인터넷이 없어도 되나요?&lt;/strong&gt;&lt;br&gt;페이지를 한 번 연 뒤에는 처리에 인터넷이 필요 없어요.&lt;/p&gt;
+&lt;h2&gt;알려진 한계 (솔직하게)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;비밀번호(암호)가 걸린 PDF는 열 수 없어요.&lt;/li&gt;
+&lt;li&gt;HEIC(아이폰 기본 사진 형식)처럼 브라우저가 읽지 못하는 이미지 형식은 지원하지 않아요.&lt;/li&gt;
+&lt;li&gt;모든 처리가 기기 메모리에서 이루어져서, 아주 큰 파일을 한 번에 많이 넣으면 느려지거나 실패할 수 있어요. 몇 개씩 나눠서 해 보세요.&lt;/li&gt;
+&lt;li&gt;PDF 합치기는 책갈피·서명·양식 같은 일부 고급 기능을 보존하지 않아요.&lt;/li&gt;
+&lt;li&gt;이미지로 다시 만든 PDF는 글자 선택·복사가 안 돼요.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;마무리&lt;/h2&gt;
+&lt;p&gt;PDF 용량 줄이기, 이미지 압축, PDF 합치기·나누기는 정말 자주 쓰는 일인데, 무료로 쓰려면 가입이나 워터마크가 따라오는 경우가 많아요. 유성랩 압축 변환기는 그런 것 없이, 내 파일이 내 기기 안에서만 움직이도록 만들었어요.&lt;/p&gt;
+&lt;p&gt;북마크해 두고 필요할 때마다 무료로, 횟수 제한 없이 쓰세요.&lt;/p&gt;
+&lt;p&gt;👉 &lt;strong&gt;유성랩 무제한 PDF·이미지 압축 변환기&lt;/strong&gt;: &lt;a href="https://yuseonghwang.github.io/yuseonglab-compressor/" target="_blank" rel="noopener"&gt;https://yuseonghwang.github.io/yuseonglab-compressor/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;다른 무료 도구들도 궁금하다면 유성랩 블로그의 다른 글도 봐 주세요.&lt;/p&gt;</textarea>
+<script>
+(function(){
+  var src = document.getElementById('src').value;
+  var st = document.getElementById('st');
+  document.getElementById('rich').addEventListener('click', async function(){
+    try {
+      var item = new ClipboardItem({
+        'text/html': new Blob([src], {type: 'text/html'}),
+        'text/plain': new Blob([src], {type: 'text/plain'})
+      });
+      await navigator.clipboard.write([item]);
+      st.textContent = '복사됨 (서식 포함)';
+    } catch (e) { st.textContent = '실패: ' + e; }
+  });
+  document.getElementById('plain').addEventListener('click', async function(){
+    try { await navigator.clipboard.writeText(src); st.textContent = 'HTML 소스 복사됨'; }
+    catch (e) { st.textContent = '실패: ' + e; }
+  });
+})();
+</script>
+</body></html>
